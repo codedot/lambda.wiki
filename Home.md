@@ -24,9 +24,8 @@ described in [arXiv:1701.04691v2][6];
 
 * `turning` — an undocumented non-optimal experimental algorithm.
 
-Each version includes the embedded read-back mechanism
-as described in Section 7 of
-[10.4204/EPTCS.225.7][4].
+All versions include the embedded read-back mechanism described
+in Section 7 of [10.4204/EPTCS.225.7][4].
 
 [1]: http://dx.doi.org/10.1016/j.entcs.2005.09.027
 [2]: https://arxiv.org/abs/1304.2290v8
