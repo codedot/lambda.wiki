@@ -35,7 +35,7 @@ as described in Section 7 of [10.4204/EPTCS.225.7][4].
 
 # CLI
 
-This package provides a `lambda` command with the following interface:
+This package provides the `lambda` command with the following interface:
 
 ```
 Usage: lambda [options] (<file> | -e <expr>)
