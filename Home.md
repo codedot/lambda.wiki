@@ -55,7 +55,7 @@ Options:
 
 # Combinators
 
-The command-line interface predefines commonly used combinators:
+The command-line interface predefines some commonly used combinators:
 
 ```
 I = x: x;
