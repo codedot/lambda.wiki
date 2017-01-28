@@ -14,8 +14,9 @@ this is the default algorithm;
 [an interaction net implementation of closed reduction][3]
 by Ian Mackie;
 
-* `optimal` — the approach of [10.4204/EPTCS.225.7][4] applied to
-[Lambdascope][5] by Vincent van Oostrom et al;
+* `optimal` — the approach of
+[_Token-passing Optimal Reduction with Embedded Read-back_][4]
+applied to [Lambdascope][5] by Vincent van Oostrom et al;
 
 * `abstract` — an experimental modification of
 Lamping's abstract algorithm,
