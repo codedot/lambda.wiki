@@ -10,8 +10,8 @@ The following encodings of the lambda calculus are included:
 by François-Régis Sinot, described in [arXiv:1304.2290v8][2],
 this is the default algorithm;
 
-* `closed` — the same approach as `normal` applied to the
-[interaction net implementation of closed reduction][3]
+* `closed` — another version of `normal` based upon
+[an interaction net implementation of closed reduction][3]
 by Ian Mackie;
 
 * `optimal` — the approach of [10.4204/EPTCS.225.7][4] applied to
